@@ -35,10 +35,10 @@ Before you begin, ensure you have:
 - root/sudo access on the machine
 - a Linux distro with `apt` (Debian, Ubuntu, etc.)
 - TCP ports `80` and `443` available and open
-- already ran Pl3xMap once with the internal web server enabled
+- already ran squaremap once with the internal web server enabled
 - the Minecraft server is currently offline
 
-#### 1 - Set up a server directory for Pl3xMap
+#### 1 - Set up a server directory for squaremap
 
 This will be the directory that the web server will serve the map from
 
@@ -64,29 +64,29 @@ $ sudo chmod -R 755 /var/www/YOUR_DOMAIN
 
 ***
 
-#### 3 - Move the files from the default Pl3xMap web directory (`~/plugins/Pl3xMap/web`) to the web server's web root directory (`/var/www/YOUR_DOMAIN/html`)
+#### 3 - Move the files from the default squaremap web directory (`~/plugins/squaremap/web`) to the web server's web root directory (`/var/www/YOUR_DOMAIN/html`)
 
 This can be done in one of two ways:
 
-##### Creating a symlink from the Pl3xMap web directory:
+##### Creating a symlink from the squaremap web directory:
 
 ```sh
-$ sudo ln -s /path/to/your/server/plugins/Pl3xMap/web /var/www/YOUR_DOMAIN/html
+$ sudo ln -s /path/to/your/server/plugins/squaremap/web /var/www/YOUR_DOMAIN/html
 ```
 
 As usual, replace `YOUR_DOMAIN` with your domain, and `/path/to/your/server/` to the path where you run the server.
 
-Updating the path in Pl3xMap's config is not required if using a symlink. Instead, your server block configuration will require additional options.
+Updating the path in squaremap's config is not required if using a symlink. Instead, your server block configuration will require additional options.
 
 ##### Copying the web directory to the web server's root directory:
 
 ```sh
-$ sudo cp /path/to/your/server/plugins/Pl3xMap/web /var/www/YOUR_DOMAIN/html
+$ sudo cp /path/to/your/server/plugins/squaremap/web /var/www/YOUR_DOMAIN/html
 ```
 
 As usual, replace `YOUR_DOMAIN` with your domain, and `/path/to/your/server/` to the path where you run the server.
 
-Now that you moved the web directory to `/var/www/YOUR_DOMAIN/html`, you need to update the path in Pl3xMap's config.
+Now that you moved the web directory to `/var/www/YOUR_DOMAIN/html`, you need to update the path in squaremap's config.
 
 The option can be found in [`config.yml`](Default-config.yml):
 ```yml
@@ -135,7 +135,7 @@ This will create a new file under `/etc/apache2/sites-available`. Paste the snip
 </VirtualHost>
 ```
 
-This will create a new site config for Pl3xMap. As usual, replace `YOUR_DOMAIN` with your domain.  
+This will create a new site config for squaremap. As usual, replace `YOUR_DOMAIN` with your domain.  
 After you're done editing the file, do `Ctrl + S` to save the file and `Ctrl + X` to exit.
 
 ***
@@ -162,7 +162,7 @@ Testing is very important. This command will check for syntax errors and any mis
 $ sudo systemctl restart apache2
 ```
 
-If there were no errors, restart Apache2 with this command. Start up your Minecraft server and make sure nothing appears in `/path/to/your/server/plugins/Pl3xMap/web`.
+If there were no errors, restart Apache2 with this command. Start up your Minecraft server and make sure nothing appears in `/path/to/your/server/plugins/squaremap/web`.
 
 Navigating to `http://YOUR_DOMAIN/` should show you the map.
 
@@ -199,7 +199,7 @@ server {
 }
 ```
 
-This will create a new site config for Pl3xMap. As usual, replace `YOUR_DOMAIN` with your domain.  
+This will create a new site config for squaremap. As usual, replace `YOUR_DOMAIN` with your domain.  
 After you're done editing the file, do `Ctrl + S` to save the file and `Ctrl + X` to exit.
 
 ***
@@ -239,7 +239,7 @@ Testing is very important. This command will check for syntax errors and any mis
 $ sudo systemctl restart nginx
 ```
 
-If there were no errors, restart NGINX with this command. Start up your Minecraft server and make sure nothing appears in `/path/to/your/server/plugins/Pl3xMap/web`.
+If there were no errors, restart NGINX with this command. Start up your Minecraft server and make sure nothing appears in `/path/to/your/server/plugins/squaremap/web`.
 
 Navigating to `http://YOUR_DOMAIN/` should show you the map.
 
@@ -248,13 +248,13 @@ Navigating to `http://YOUR_DOMAIN/` should show you the map.
 "A reverse proxy is a server that sits in front of one or more web servers, intercepting requests from clients."  
 \- [Cloudflare](https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/)
 
-This route will allow the use of a domain and existing web server without modifying Pl3xMap's internal web server.
+This route will allow the use of a domain and existing web server without modifying squaremap's internal web server.
 
 Before you begin, ensure you have:
 - root/sudo access on the machine
 - a Linux distro with `apt` (Debian, Ubuntu, etc.)
 - TCP ports `80` and `443` available and open
-- Pl3xMap's internal server is enabled and functional
+- squaremap's internal server is enabled and functional
 
 There are two different sections for configuring Apache2 and NGINX.
 
@@ -282,7 +282,7 @@ This will create a new file under `/etc/apache2/sites-available`. Paste the snip
 
 ```yaml
 <VirtualHost *:80>
-  # reverse proxy to Pl3xMap instance
+  # reverse proxy to squaremap instance
   ProxyPass "/" "http://MAP_IP:MAP_PORT/"
   ProxyPassReverse "/" "http://MAP_IP:MAP_PORT/"
 
@@ -290,7 +290,7 @@ This will create a new file under `/etc/apache2/sites-available`. Paste the snip
 </VirtualHost>
 ```
 
-This will create a new site config for Pl3xMap. Replace `YOUR_DOMAIN` with your domain, `MAP_IP` with the IP hosting your Pl3xMap instance, and `MAP_PORT` with the port Pl3xMap is hosted on.  
+This will create a new site config for squaremap. Replace `YOUR_DOMAIN` with your domain, `MAP_IP` with the IP hosting your squaremap instance, and `MAP_PORT` with the port squaremap is hosted on.  
 After you're done editing the file, do `Ctrl + S` to save the file and `Ctrl + X` to exit.
 
 ***
@@ -317,7 +317,7 @@ Testing is very important. This command will check for syntax errors and any mis
 $ sudo systemctl restart apache2
 ```
 
-If there were no errors, restart Apache2 with this command. Start up your Minecraft server and make sure Pl3xMap's internal server is running.
+If there were no errors, restart Apache2 with this command. Start up your Minecraft server and make sure squaremap's internal server is running.
 
 Navigating to `http://YOUR_DOMAIN/` should show you the map.
 
@@ -346,12 +346,12 @@ server {
   server_name YOUR_DOMAIN; # the name of the server
 
   location / {
-    proxy_pass http://MAP_IP:MAP_PORT; # reverse proxy to Pl3xMap instance
+    proxy_pass http://MAP_IP:MAP_PORT; # reverse proxy to squaremap instance
   }
 }
 ```
 
-This will create a new site config for Pl3xMap. Replace `YOUR_DOMAIN` with your domain, `MAP_IP` with the IP hosting your Pl3xMap instance, and `MAP_PORT` with the port Pl3xMap is hosted on.  
+This will create a new site config for squaremap. Replace `YOUR_DOMAIN` with your domain, `MAP_IP` with the IP hosting your squaremap instance, and `MAP_PORT` with the port squaremap is hosted on.  
 After you're done editing the file, do `Ctrl + S` to save the file and `Ctrl + X` to exit.
 
 ***
@@ -392,7 +392,7 @@ Testing is very important. This command will check for syntax errors and any mis
 $ sudo systemctl restart nginx
 ```
 
-If there were no errors, restart NGINX with this command. Start up your Minecraft server and make sure Pl3xMap's internal server is running.
+If there were no errors, restart NGINX with this command. Start up your Minecraft server and make sure squaremap's internal server is running.
 
 Navigating to `http://YOUR_DOMAIN/` should show you the map.
 
