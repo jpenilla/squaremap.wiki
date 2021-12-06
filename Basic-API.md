@@ -26,11 +26,11 @@ To register your LayerProvider to a MapWorld:
 
 ```java
 api.getWorldIfEnabled(world).ifPresent(mapWorld -> {
-    Key key = Key.of("my_unique_layer_key");
-    SimpleLayerProvider provider = SimpleLayerProvider.builder("My Layer")
-      .showControls(true)
-      .build();
-    mapWorld.layerRegistry().register(key, provider);
+  Key key = Key.of("my_unique_layer_key");
+  SimpleLayerProvider provider = SimpleLayerProvider.builder("My Layer")
+    .showControls(true)
+    .build();
+  mapWorld.layerRegistry().register(key, provider);
 });
 ```
 
