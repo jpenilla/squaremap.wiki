@@ -15,7 +15,7 @@ The plugin only has 1 command, `/squaremap` with an alias of `/map`. This comman
 /map cancelrender [world]
 ```
 
-Permission: `pl3xmap.command.cancelrender`
+Permission: `squaremap.command.cancelrender`
 
 This will stop any full or radius render that is currently running on the specified world.
 
@@ -36,7 +36,7 @@ This will confirm any potentially dangerous action. Right now it's only used for
 /map fullrender [world]
 ```
 
-Permission: `pl3xmap.command.fullrender`
+Permission: `squaremap.command.fullrender`
 
 This will start a full render on the specified world. Regions will start rendering from the world's spawn point and spiral outward until all regions have been mapped.
 
@@ -60,7 +60,7 @@ This will show the interactive help menu. Insert a full command and subcommand a
 /map hide [player]
 ```
 
-Permission: `pl3xmap.command.hide`
+Permission: `squaremap.command.hide`
 
 Hides a player from the map.
 
@@ -73,7 +73,7 @@ Players can omit the player param to hide themselves.
 /map pauserender <world>
 ```
 
-Permission: `pl3xmap.command.pauserender`
+Permission: `squaremap.command.pauserender`
 
 This will pause any full/radius render in the specified world. Issue the command a second time to resume the render.
 
@@ -86,7 +86,7 @@ Players can omit the world param to use their current world.
 /map radiusrender <world> <radius> [center]
 ```
 
-Permission: `pl3xmap.command.radiusrender`
+Permission: `squaremap.command.radiusrender`
 
 This will start a radius render on the specified world. Regions will start rendering from the specified center point and spiral outward until all regions within the block radius from the center have been mapped.
 
@@ -101,7 +101,7 @@ Players can omit the center param to use their current location as the center.
 /map reload
 ```
 
-Permission: `pl3xmap.command.reload`
+Permission: `squaremap.command.reload`
 
 This reloads the plugin's configuration files.
 
@@ -112,7 +112,7 @@ This reloads the plugin's configuration files.
 /map resetmap <world>
 ```
 
-Permission: `pl3xmap.command.resetmap`
+Permission: `squaremap.command.resetmap`
 
 This reset the map for the specified world. This deletes _all_ map tiles for this world. This **cannot** be undone!
 
@@ -123,7 +123,7 @@ This reset the map for the specified world. This deletes _all_ map tiles for thi
 /map show [player]
 ```
 
-Permission: `pl3xmap.command.show`
+Permission: `squaremap.command.show`
 
 Shows a player on the map.
 
