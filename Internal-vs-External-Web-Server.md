@@ -1,6 +1,6 @@
 ## Internal Server
 
-Pl3xMap ships with a very basic internal web server to help host your map files. It has all the bells and whistles you'll need to get your map online and sharable.
+squaremap ships with a very basic internal web server to help host your map files. It has all the bells and whistles you'll need to get your map online and sharable.
 
 ```yaml
   # the internal web server settings
