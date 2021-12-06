@@ -1,29 +1,27 @@
-## Maven
-
+Maven
 ```xml
 <repository>
-    <id>pl3x-repo</id>
-    <url>https://repo.pl3x.net/</url>
+    <id>squaremap-snapshots</id>
+    <url>https://repo.jpenilla.xyz/snapshots/</url>
 </repository>
 ```
 ```xml
 <dependency>
-    <groupId>net.pl3x.map</groupId>
-    <artifactId>pl3xmap-api</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <groupId>xyz.jpenilla</groupId>
+    <artifactId>squaremap-api</artifactId>
+    <version>1.1.0-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
 
-## Gradle
-
+Gradle
 ```kotlin
 repositories {
-    maven("https://repo.pl3x.net/")
+    maven("https://repo.jpenilla.xyz/snapshots/")
 }
 ```
 ```kotlin
 dependencies {
-    compileOnly("net.pl3x.map", "pl3xmap-api", "1.0.0-SNAPSHOT")
+    compileOnly("xyz.jpenilla", "squaremap-api", "1.1.0-SNAPSHOT")
 }
 ```
