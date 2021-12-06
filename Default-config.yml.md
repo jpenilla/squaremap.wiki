@@ -22,7 +22,7 @@ settings:
   commands:
 
     # The main command used
-    main-command-label: pl3xmap
+    main-command-label: squaremap
 
     # List of aliases to the main command
     main-command-aliases:
