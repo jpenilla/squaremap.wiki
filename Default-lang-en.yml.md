@@ -10,7 +10,7 @@ unpaused-renders: <green>Unpaused renders for <world>
 click-for-help: Click for help
 plugin-reloaded: <green><name> v<version> reloaded
 command:
-  prefix: '<white>[<gradient:#C028FF:#5B00FF>Pl3xMap</gradient>]</white> '
+  prefix: '<white>[<gradient:#C028FF:#5B00FF>squaremap</gradient>]</white> '
   message:
     console-must-specify-player: <red>You must specify a target player when running
       this command from console
@@ -22,7 +22,7 @@ command:
     confirmation-required: <red>Confirmation required. Confirm using /<command> confirm.
     no-pending-commands: <red>You don't have any pending commands.
   description:
-    help: Get help for Pl3xmap commands
+    help: Get help for squaremap commands
     resetmap: Resets the map of a specified world
     confirm: Confirm a pending command
     reload: Reloads the plugin
@@ -45,7 +45,7 @@ command:
     not-hidden: <red><player> is not hidden from map
     shown: <green><player> is no longer hidden from map
 ui:
-  page-title: Pl3xMap - {world}
+  page-title: squaremap - {world}
   coordinates: Coordinates<br/>{x}, {z}
   sidebar:
     player-list: Players ({cur}/{max})
@@ -55,7 +55,6 @@ ui:
     world-spawn: Spawn
     world-border: World Border
 log:
-  prefix: <dark_aqua>[<light_purple>Pl3xMap</light_purple>]</dark_aqua>
   started-full-render: <dark_aqua>Started full map render for <yellow><world>
   started-radius-render: <dark_aqua>Started radius map render for <yellow><world>
   scanning-region-files: <yellow>Scanning region files...
