@@ -1,4 +1,4 @@
-The plugin only has 1 command, `/pl3xmap` with an alias of `/map`. This command and alias can be changed to your liking in `config.yml`. The command has many subcommands to perform specific actions.
+The plugin only has 1 command, `/squaremap` with an alias of `/map`. This command and alias can be changed to your liking in `config.yml`. The command has many subcommands to perform specific actions.
 
 ---
 
