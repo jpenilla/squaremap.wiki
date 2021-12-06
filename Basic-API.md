@@ -14,13 +14,12 @@ MapWorld mapWorld = api.getWorldIfEnabled(world).orElse(null);
 To create a LayerProvider:
 
 ```java
-SimpleLayerProvider provider = SimpleLayerProvider
-        .builder("Layer Label")
-        .showControls(true)
-        .defaultHidden(false)
-        .layerPriority(5);
-        .zIndex(250);
-        .build();
+SimpleLayerProvider provider = SimpleLayerProvider.builder("Layer Label")
+  .showControls(true)
+  .defaultHidden(false)
+  .layerPriority(5);
+  .zIndex(250);
+  .build();
 ```
 
 To register your LayerProvider to a MapWorld:
@@ -28,10 +27,9 @@ To register your LayerProvider to a MapWorld:
 ```java
 api.getWorldIfEnabled(world).ifPresent(mapWorld -> {
     Key key = Key.of("my_unique_layer_key");
-    SimpleLayerProvider provider = SimpleLayerProvider
-            .builder("My Layer")
-            .showControls(true)
-            .build();
+    SimpleLayerProvider provider = SimpleLayerProvider.builder("My Layer")
+      .showControls(true)
+      .build();
     mapWorld.layerRegistry().register(key, provider);
 });
 ```
