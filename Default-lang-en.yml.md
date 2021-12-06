@@ -8,14 +8,15 @@ successfully-reset-map: <green>Successfully reset map for <world>
 paused-renders: <green>Paused renders for <world>
 unpaused-renders: <green>Unpaused renders for <world>
 click-for-help: Click for help
+click-to-confirm: Click to confirm
 plugin-reloaded: <green><name> v<version> reloaded
 command:
   prefix: '<white>[<gradient:#C028FF:#5B00FF>squaremap</gradient>]</white> '
   message:
     console-must-specify-player: <red>You must specify a target player when running
       this command from console
-    console-must-specify-world: <red>No player found for input '<input>'
-    player-not-found-for-input: <red>You must specify the world when running this
+    player-not-found-for-input: <red>No player found for input '<input>'
+    console-must-specify-world: <red>You must specify the world when running this
       command from console
     no-such-world: <red>No such world '<world>'
     map-not-enabled-for-world: <red>Map is not enabled for world '<world>'
@@ -55,31 +56,24 @@ ui:
     world-spawn: Spawn
     world-border: World Border
 log:
-  started-full-render: <dark_aqua>Started full map render for <yellow><world>
-  started-radius-render: <dark_aqua>Started radius map render for <yellow><world>
-  scanning-region-files: <yellow>Scanning region files...
-  found-total-region-files: <green>Found <gray><total> <green>region files
-  finished-rendering: <dark_aqua>Finished rendering map for <yellow><world>
-  cancelled-rendering: <dark_aqua>Rendering map for <yellow><world> <dark_aqua>has
-    been interrupted
-  resumed-rendering: <dark_aqua>Rendering map for <yellow><world> <dark_aqua>has been
-    resumed
-  scanning-region-progress: <gray>(</gray><yellow><percent></yellow><gray>)</gray>
-    <dark_aqua>World<gray>:</gray> <yellow><world></yellow> Chunks<gray>:</gray> <yellow><current_chunks></yellow><gray>/</gray><yellow><total_chunks></yellow>
-    Elapsed<gray>:</gray> <yellow><elapsed></yellow> ETA<gray>:</gray> <yellow><eta></yellow>
-    Rate<gray>:</gray> <yellow><rate></yellow> cps
-  scanning-region-progress-with-regions: <gray>(</gray><yellow><percent></yellow><gray>)</gray>
-    <dark_aqua>World<gray>:</gray> <yellow><world></yellow> Regions<gray>:</gray>
-    <yellow><current_regions></yellow><gray>/</gray><yellow><total_regions></yellow>
-    Chunks<gray>:</gray> <yellow><current_chunks></yellow><gray>/</gray><yellow><total_chunks></yellow>
-    Elapsed<gray>:</gray> <yellow><elapsed></yellow> ETA<gray>:</gray> <yellow><eta></yellow>
-    Rate<gray>:</gray> <yellow><rate></yellow> cps
-  internal-web-disabled: <green>Internal webserver is disabled in config.yml
-  internal-web-started: <green>Internal webserver running on <bind>:<port>
-  internal-web-stopped: <green>Internal webserver stopped
+  started-full-render: Started full map render for <world>
+  started-radius-render: Started radius map render for <world>
+  scanning-region-files: Scanning region files... (this may take a moment)
+  found-total-region-files: Found <total> region files
+  finished-rendering: Finished rendering map for <world>
+  cancelled-rendering: Rendering map for <world> has been interrupted
+  resumed-rendering: Rendering map for <world> has been resumed
+  scanning-region-progress: '(<percent>) World: <world> Chunks: <current_chunks>/<total_chunks>
+    Elapsed: <elapsed> ETA: <eta> Rate: <rate> cps'
+  scanning-region-progress-with-regions: '(<percent>) World: <world> Regions: <current_regions>/<total_regions>
+    Chunks: <current_chunks>/<total_chunks> Elapsed: <elapsed> ETA: <eta> Rate: <rate>
+    cps'
+  internal-web-disabled: Internal webserver is disabled in config.yml
+  internal-web-started: Internal webserver running on <bind>:<port>
+  internal-web-stopped: Internal webserver stopped
   internal-web-start-error: Internal webserver could not start
-  could-not-create-directory: Could not create directory! {path}
-  could-not-save-region: Could not save map for region {x},{z}
+  could-not-create-directory: Could not create directory! <path>
+  could-not-save-region: Could not save map for region <x>,<z>
   internal-web-not-running: An error occurred with the internal webserver
 
 ```
