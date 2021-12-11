@@ -68,6 +68,19 @@ Players can omit the player param to hide themselves.
 
 ---
 
+**show**:
+```
+/map show [player]
+```
+
+Permission: `squaremap.command.show`
+
+Shows a player on the map.
+
+Players can omit the player param to show themselves.
+
+---
+
 **pauserender**:
 ```
 /map pauserender <world>
@@ -115,19 +128,6 @@ This reloads the plugin's configuration files.
 Permission: `squaremap.command.resetmap`
 
 This reset the map for the specified world. This deletes _all_ map tiles for this world. This **cannot** be undone!
-
----
-
-**show**:
-```
-/map show [player]
-```
-
-Permission: `squaremap.command.show`
-
-Shows a player on the map.
-
-Players can omit the player param to show themselves.
 
 ---
 
