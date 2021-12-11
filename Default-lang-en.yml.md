@@ -7,11 +7,7 @@ cancelled-render: <green>Render cancelled for <world>
 successfully-reset-map: <green>Successfully reset map for <world>
 paused-renders: <green>Paused renders for <world>
 unpaused-renders: <green>Unpaused renders for <world>
-click-for-help: Click for help
-click-to-confirm: Click to confirm
-plugin-reloaded: <green><name> v<version> reloaded
 command:
-  prefix: '<white>[<gradient:#C028FF:#5B00FF>squaremap</gradient>]</white> '
   message:
     console-must-specify-player: <red>You must specify a target player when running
       this command from console
@@ -22,6 +18,14 @@ command:
     map-not-enabled-for-world: <red>Map is not enabled for world '<world>'
     confirmation-required: <red>Confirmation required. Confirm using /<command> confirm.
     no-pending-commands: <red>You don't have any pending commands.
+    progresslogging:
+      enabled: <green>Render progress logging has been enabled.
+      disabled: <green>Render progress logging has been disabled.
+      set-rate: <green>Render progress logging interval has been set to </green><seconds>
+        seconds
+      statusmessage: 'Render progress logging enabled: <enabled>, interval: <green><seconds></green>
+        seconds'
+  prefix: '<white>[<gradient:#C028FF:#5B00FF>squaremap</gradient>]</white> '
   description:
     help: Get help for squaremap commands
     resetmap: Resets the map of a specified world
@@ -31,6 +35,9 @@ command:
     cancel-render: Cancels a render for the specified world
     pause-render: Pauses all renders for the specified world
     radius-render: Starts a radius render
+    progresslogging:
+      toggle: Toggles render progress logging on or off
+      rate: Sets the interval in seconds for logging render progress
     hide: Hide a player from the map view
     show: Show a player on the map view
   argument:
@@ -45,6 +52,9 @@ command:
   show:
     not-hidden: <red><player> is not hidden from map
     shown: <green><player> is no longer hidden from map
+click-for-help: Click for help
+click-to-confirm: Click to confirm
+click-to-toggle: Click to toggle
 ui:
   page-title: squaremap - {world}
   coordinates: Coordinates<br/>{x}, {z}
@@ -55,6 +65,7 @@ ui:
     player-tracker: Players
     world-spawn: Spawn
     world-border: World Border
+plugin-reloaded: <green><name> v<version> reloaded
 log:
   started-full-render: Started full map render for <world>
   started-radius-render: Started radius map render for <world>
@@ -73,7 +84,10 @@ log:
   internal-web-stopped: Internal webserver stopped
   internal-web-start-error: Internal webserver could not start
   could-not-create-directory: Could not create directory! <path>
+  could-not-read-region: Could not read map image for region <x>,<z> (image corrupted?).
+    It will be overwritten.
   could-not-save-region: Could not save map for region <x>,<z>
   internal-web-not-running: An error occurred with the internal webserver
+
 
 ```
