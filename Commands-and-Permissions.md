@@ -83,7 +83,7 @@ Players can omit the player param to show themselves.
 
 **pauserender**:
 ```
-/map pauserender <world>
+/map pauserender [world]
 ```
 
 Permission: `squaremap.command.pauserender`
