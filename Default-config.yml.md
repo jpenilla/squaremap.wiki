@@ -165,7 +165,7 @@ world-settings:
         # should biome grass/foliage blend together (like in game)
         # possible values are 0 - 15
         # 0 will disable this feature
-        blend-biomes: 4
+        blend-biomes: 3
 
       # glass settings
       glass:
