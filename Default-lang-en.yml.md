@@ -36,6 +36,7 @@ command:
     pause-render: Pauses all renders for the specified world
     radius-render: Starts a radius render
     progresslogging:
+      status: Prints the current settings for render progress logging
       toggle: Toggles render progress logging on or off
       rate: Sets the interval in seconds for logging render progress
     hide: Hide a player from the map view
