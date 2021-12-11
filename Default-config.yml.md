@@ -89,6 +89,11 @@ settings:
       # hide - default to pushed in and hide the pin button
       pinned: pinned
 
+# configure whether renders log progress and how often
+render-progress-logging:
+  enabled: true
+  interval-seconds: 1
+
 # per-world map settings
 world-settings:
 
@@ -125,9 +130,6 @@ world-settings:
       # the maximum height which to draw blocks on the map.
       # use -1 to use the world's max build height.
       max-height: -1
-
-      # how often (in seconds) to display render progress in console
-      render-progress-interval: 1
 
       # This number of JVM threads to use for rendering
       # (this is _not_ the same as cpu threads/cores)
