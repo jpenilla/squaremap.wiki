@@ -128,3 +128,36 @@ Permission: `squaremap.command.show`
 Shows a player on the map.
 
 Players can omit the player param to show themselves.
+
+---
+
+**progresslogging**:
+```
+/map progresslogging
+```
+
+Permission: `squaremap.command.progresslogging`
+
+Shows the current render progress logging settings (whether it is enabled or disabled, and the interval in seconds).
+
+---
+
+**progresslogging toggle**:
+```
+/map progresslogging toggle
+```
+
+Permission: `squaremap.command.progresslogging`
+
+Toggles whether renders log their progress.
+
+---
+
+**progresslogging rate**:
+```
+/map progresslogging rate <seconds>
+```
+
+Permission: `squaremap.command.progresslogging`
+
+Configures the rate at which renders log progress, in seconds.
