@@ -18,6 +18,9 @@ settings:
     # This triggers when a player breaks a block
     BlockBreakEvent: true
 
+    # This triggers when a block fades, melts or disappears based on world conditions 
+    BlockFadeEvent: true
+
     # This triggers when a block is destroyed by fire
     BlockBurnEvent: true
 
