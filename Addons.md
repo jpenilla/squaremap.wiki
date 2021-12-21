@@ -1,5 +1,5 @@
 ## Plugins with direct integration
- - ...
+ - ChunkyBorder 1.0.64+ - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
 
 ## Addon plugins
  - Pl3xMap-Marker - [GitHub](https://github.com/SentixDev/Pl3xMap-Marker)
