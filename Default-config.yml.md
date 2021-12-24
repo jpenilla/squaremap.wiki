@@ -293,4 +293,7 @@ world-settings:
         # hide players in spectator gamemode
         spectators: true
 
+      # whether to use display names/colored nicknames instead of usernames on the map
+      use-display-names: false
+
 ```
