@@ -87,7 +87,7 @@ settings:
       # pinned - default to pulled out and pinned
       # unpinned - default to pushed in and unpinned
       # hide - default to pushed in and hide the pin button
-      pinned: pinned
+      pinned: unpinned
 
 # configure whether renders log progress and how often
 render-progress-logging:
