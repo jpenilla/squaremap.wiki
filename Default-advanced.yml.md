@@ -175,12 +175,9 @@ world-settings:
 
         # map of biomes and their foliage (plant) colors
         foliage:
-          minecraft:dark_forest_hills: '#1c7b07'
           minecraft:bamboo_jungle: '#1f8907'
-          minecraft:bamboo_jungle_hills: '#1f8907'
-          minecraft:jungle_hills: '#1f8907'
           minecraft:jungle: '#1f8907'
           minecraft:dark_forest: '#1c7b07'
-          minecraft:jungle_edge: '#1f8907'
+          minecraft:sparse_jungle: '#1f8907'
 
 ```
