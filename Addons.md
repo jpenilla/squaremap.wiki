@@ -1,5 +1,7 @@
 ## Plugins with direct integration
- - ChunkyBorder 1.0.64+ - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
+ - ChunkyBorder - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
+ - HuskHomes2 - [GitHub](https://github.com/WiIIiam278/HuskHomes2) | [Spigot](https://www.spigotmc.org/resources/huskhomes2.83767/)
+ - HuskTowns - [GitHub](https://github.com/WiIIiam278/HuskTowns) | [Spigot](https://www.spigotmc.org/resources/husktowns.92672/)
 
 ## Addon plugins
  - squaremap-addons - [GitHub](https://github.com/jpenilla/squaremap-addons)
