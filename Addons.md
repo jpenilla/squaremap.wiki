@@ -14,6 +14,7 @@
       - squaremap-mobs
       - squaremap-signs
       - squaremap-skins
+      - squaremap-vanish
       - squaremap-worldguard
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
  - Pl3xMap-Marker - [GitHub](https://github.com/SentixDev/Pl3xMap-Marker)
