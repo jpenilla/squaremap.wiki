@@ -6,6 +6,7 @@
 ## Addon plugins
  - squaremap-addons - [GitHub](https://github.com/jpenilla/squaremap-addons)
    - The `squaremap-addons` repo houses several squaremap addons, including:
+      - squaremap-banners
       - squaremap-claimchunk
       - squaremap-deathspot
       - squaremap-essentialsx
