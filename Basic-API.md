@@ -1,7 +1,7 @@
-To get an instance of the Pl3xMap API:
+To get an instance of the squaremap API:
 
 ```java
-Pl3xMap api = Pl3xMapProvider.get();
+Squaremap api = SquaremapProvider.get();
 ```
 
 To get a MapWorld from the API:
