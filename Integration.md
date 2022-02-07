@@ -1,8 +1,8 @@
 Maven
 ```xml
 <repository>
-    <id>squaremap-snapshots</id>
-    <url>https://repo.jpenilla.xyz/snapshots/</url>
+    <id>sonatype-snapshots</id>
+    <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
 </repository>
 ```
 ```xml
@@ -17,7 +17,7 @@ Maven
 Gradle
 ```kotlin
 repositories {
-    maven("https://repo.jpenilla.xyz/snapshots/")
+    maven("https://s01.oss.sonatype.org/content/repositories/snapshots/")
 }
 ```
 ```kotlin
