@@ -49,7 +49,9 @@ settings:
     # The compression of the PNG tile images
     # (0.0 to favor speed, 1.0 to favor compression)
     # Compression may or may not slow down renders a bit.
-    compress-images: 0.0
+    compress-images:
+        enabled: false
+        value: 0.0
 
   # web directory settings (where all the public files go)
   web-directory:
