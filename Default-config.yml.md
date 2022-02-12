@@ -7,26 +7,43 @@ config-version: 1
 # global settings which apply across the entire plugin/server
 settings:
 
-  # set the web address players use to connect to your map. this
-  # is only used for the fabric client mod to know where to connect
-  web-address: http://localhost:8080
-
-  # output extra information to console (can be spammy)
-  debug-mode: false
-
   # set which language file to use. only english is supplied,
   # but you can add your own (PRs welcome)
   language-file: lang-en.yml
 
-  # Edit the commands and aliases registered by this plugin
-  commands:
+  # output extra information to console (can be spammy)
+  debug-mode: false
 
-    # The main command used
-    main-command-label: squaremap
+  # enable/disable checking for updates on startup
+  update-checker: true
 
-    # List of aliases to the main command
-    main-command-aliases:
-    - map
+  # set the web address players use to connect to your map. this
+  # is only used for the fabric client mod to know where to connect
+  web-address: http://localhost:8080
+
+  # web directory settings (where all the public files go)
+  web-directory:
+
+    # the path where the public web directory is
+    # relative paths are from the plugin directory
+    # absolute paths will work here, too
+    path: web
+
+    # should the plugin overwrite all the public web files when
+    # the plugin starts up set to false if you want to edit the
+    # files by hand, but be warned you will have to keep the
+    # files updated yourself when internal changes happen
+    auto-update: true
+
+  # Control the quality of the tile images
+  image-quality:
+
+    # The compression of the PNG tile images
+    # (0.0 to favor speed, 1.0 to favor compression)
+    # Compression may or may not slow down renders a bit.
+    compress-images:
+        enabled: false
+        value: 0.0
 
   # the internal web server settings
   internal-webserver:
@@ -42,30 +59,6 @@ settings:
 
     # the port the internal web server will bind to
     port: 8080
-
-  # Control the quality of the tile images
-  image-quality:
-
-    # The compression of the PNG tile images
-    # (0.0 to favor speed, 1.0 to favor compression)
-    # Compression may or may not slow down renders a bit.
-    compress-images:
-        enabled: false
-        value: 0.0
-
-  # web directory settings (where all the public files go)
-  web-directory:
-
-    # the path where the public web directory is
-    # relative paths are from the plugin directory
-    # absolute paths will work here, too
-    path: web
-
-    # should the plugin overwrite all the public web files when
-    # the plugin starts up set to false if you want to edit the
-    # files by hand, but be warned you will have to keep the
-    # files updated yourself when internal changes happen
-    auto-update: true
 
   # global UI settings
   ui:
@@ -91,10 +84,20 @@ settings:
       # hide - default to pushed in and hide the pin button
       pinned: unpinned
 
-# configure whether renders log progress and how often
-render-progress-logging:
-  enabled: true
-  interval-seconds: 1
+  # Edit the commands and aliases registered by this plugin
+  commands:
+
+    # The main command used
+    main-command-label: squaremap
+
+    # List of aliases to the main command
+    main-command-aliases:
+    - map
+
+  # configure whether renders log progress and how often
+  render-progress-logging:
+    enabled: true
+    interval-seconds: 1
 
 # per-world map settings
 world-settings:
@@ -112,6 +115,9 @@ world-settings:
       # the variable {world} will be replaced by the real name
       # of the world
       display_name: '{world}'
+
+      # allows specifying a custom order for the world list. sorted from lowest to highest value.
+      order: 0
 
       # the icon to use for this world. icons are located in
       # the web/images/icons/ folder.
@@ -245,6 +251,11 @@ world-settings:
 
           # the z-index of the world border on the map
           z-index: 1
+
+      # allows restricting the render-able area of the map. note that this will not affect already-rendered regions.
+      visibility-limits:
+      -   type: world-border
+          enabled: 'false'
 
     # player tracker settings
     player-tracker:
