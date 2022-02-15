@@ -1,15 +1,19 @@
+Releases are published to Maven Central
+
+<details>
+<summary>Using snapshot builds</summary>
+
+> Snapshot builds are available on the Sonatype snapshots maven repository: `https://s01.oss.sonatype.org/content/repositories/snapshots/`
+>
+> Consult your build tool's documentation for details on adding maven repositories to your project.
+</details>
+
 Maven
-```xml
-<repository>
-    <id>sonatype-snapshots</id>
-    <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
-</repository>
-```
 ```xml
 <dependency>
     <groupId>xyz.jpenilla</groupId>
     <artifactId>squaremap-api</artifactId>
-    <version>1.1.0-SNAPSHOT</version>
+    <version>1.1.1</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -17,11 +21,10 @@ Maven
 Gradle
 ```kotlin
 repositories {
-    maven("https://s01.oss.sonatype.org/content/repositories/snapshots/")
+    mavenCentral()
 }
-```
-```kotlin
+
 dependencies {
-    compileOnly("xyz.jpenilla", "squaremap-api", "1.1.0-SNAPSHOT")
+    compileOnly("xyz.jpenilla", "squaremap-api", "1.1.1")
 }
 ```
