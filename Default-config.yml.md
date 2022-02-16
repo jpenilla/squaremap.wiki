@@ -114,7 +114,7 @@ world-settings:
       # the world's display name
       # the variable {world} will be replaced by the real name
       # of the world
-      display_name: '{world}'
+      display-name: '{world}'
 
       # allows specifying a custom order for the world list. sorted from lowest to highest value.
       order: 0
