@@ -18,10 +18,10 @@ world-settings:
   default:
     map:
       enabled: true
-  world_nether:
+  minecraft:the_nether:
     map:
       enabled: false
-  world_the_end:
+  minecraft:the_end:
     map:
       enabled: false
 ```
@@ -35,7 +35,7 @@ world-settings:
   default:
     map:
       enabled: false
-  world:
+  minecraft:overworld:
     map:
       enabled: true
 ```
@@ -53,13 +53,13 @@ world-settings:
   default:
     map:
       display_name: {world}
-  world:
+  minecraft:overworld:
     map:
       display_name: Overworld
-  world_nether:
+  minecraft:the_nether:
     map:
       display_name: Nether
-  world_the_end:
+  minecraft:the_end:
     map:
       display_name: The End
 ```
