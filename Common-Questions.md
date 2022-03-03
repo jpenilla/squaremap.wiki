@@ -46,22 +46,22 @@ This simply disables _all_ worlds by default, then explicitly enables only the m
 
 ## How do I change the name of the world in the sidebar?
 
-Same thing as [How do I disable/enable worlds](#how-do-i-disableenable-worlds), use the per-world settings to override the `display_name` of the worlds.
+Same thing as [How do I disable/enable worlds](#how-do-i-disableenable-worlds), use the per-world settings to override the `display-name` of the worlds.
 
 ```yaml
 world-settings:
   default:
     map:
-      display_name: {world}
+      display-name: {world}
   minecraft:overworld:
     map:
-      display_name: Overworld
+      display-name: Overworld
   minecraft:the_nether:
     map:
-      display_name: Nether
+      display-name: Nether
   minecraft:the_end:
     map:
-      display_name: The End
+      display-name: The End
 ```
 
 Here, the `{world}` is a variable that gets replaced with the world's _real_ name. For a lot of people, this is undesirable because of the capitalization and underscores. So just override each world with your own display name.
@@ -104,4 +104,4 @@ ui:
   page-title: squaremap - {world}
 ```
 
-The `{world}` variable here is from the world's `display_name` in `config.yml`.
+The `{world}` variable here is from the world's `display-name` in `config.yml`.
