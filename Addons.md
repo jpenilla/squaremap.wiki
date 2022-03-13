@@ -19,9 +19,8 @@
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
  - MapTowny - [GitHub](https://github.com/TownyAdvanced/MapTowny/releases)
    - Towny integration for squaremap
- - Pl3xMap-Marker - [GitHub](https://github.com/SentixDev/Pl3xMap-Marker)
+ - squaremarker - [GitHub](https://github.com/SentixDev/squaremarker)
    - Allows creating map markers through in-game commands
-   - Be sure to download the `-squaremap` version of the plugin!
 
 
 ***
