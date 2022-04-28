@@ -60,7 +60,7 @@ click-to-toggle: Click to toggle
 plugin-reloaded: <green><name> v<version> reloaded
 ui:
     page-title: squaremap - {world}
-    coordinates: Coordinates{x}, {z}
+    coordinates: Coordinates<br/>{x}, {z}
     sidebar:
         player-list: Players ({cur}/{max})
         world-list: Worlds
