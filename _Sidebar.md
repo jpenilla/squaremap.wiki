@@ -9,7 +9,7 @@
   * [[Addons/Plugin Integrations|Addons]]
   * [[Common Questions|Common Questions]]
 * **Plugin Developers**
-  * [[Integration|Integration]]
-  * [[Basic API|Basic API]]
+  * [[API Dependency Information|API Dependency Information]]
+  * [[API Basics|API Basics]]
   * [[LayerProviders]]
   * [[Markers|Markers]]
