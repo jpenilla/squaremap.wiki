@@ -13,7 +13,7 @@ Maven
 <dependency>
     <groupId>xyz.jpenilla</groupId>
     <artifactId>squaremap-api</artifactId>
-    <version>1.1.4</version>
+    <version>1.1.5</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -25,6 +25,6 @@ repositories {
 }
 
 dependencies {
-    compileOnly("xyz.jpenilla", "squaremap-api", "1.1.4")
+    compileOnly("xyz.jpenilla", "squaremap-api", "1.1.5")
 }
 ```
