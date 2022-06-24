@@ -1,5 +1,5 @@
 ## Plugins with direct integration
- - ChunkyBorder - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
+ - ChunkyBorder (Paper & Fabric) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
  - HuskHomes2 - [GitHub](https://github.com/WiIIiam278/HuskHomes2) | [Spigot](https://www.spigotmc.org/resources/huskhomes2.83767/)
  - HuskTowns - [GitHub](https://github.com/WiIIiam278/HuskTowns) | [Spigot](https://www.spigotmc.org/resources/husktowns.92672/)
 
