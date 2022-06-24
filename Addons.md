@@ -17,10 +17,10 @@
       - squaremap-vanish
       - squaremap-worldguard
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
+ - squaremarker - [GitHub](https://github.com/SentixDev/squaremarker)
+   - Allows creating map markers through in-game commands (also supports Fabric)
  - MapTowny - [GitHub](https://github.com/TownyAdvanced/MapTowny/releases)
    - Towny integration for squaremap
- - squaremarker - [GitHub](https://github.com/SentixDev/squaremarker)
-   - Allows creating map markers through in-game commands
 
 
 ***
