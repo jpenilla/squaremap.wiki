@@ -1,3 +1,5 @@
+Note: Addons listed below are assumed to be for Paper only unless otherwise noted.
+
 ## Plugins with direct integration
  - ChunkyBorder (Paper & Fabric) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
  - HuskHomes2 - [GitHub](https://github.com/WiIIiam278/HuskHomes2) | [Spigot](https://www.spigotmc.org/resources/huskhomes2.83767/)
@@ -17,8 +19,8 @@
       - squaremap-vanish
       - squaremap-worldguard
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
- - squaremarker - [GitHub](https://github.com/SentixDev/squaremarker)
-   - Allows creating map markers through in-game commands (also supports Fabric)
+ - squaremarker (Paper & Fabric) - [GitHub](https://github.com/SentixDev/squaremarker)
+   - Allows creating map markers through in-game commands
  - MapTowny - [GitHub](https://github.com/TownyAdvanced/MapTowny/releases)
    - Towny integration for squaremap
 
