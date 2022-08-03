@@ -19,6 +19,8 @@ Note: Addons listed below are assumed to be for Paper only unless otherwise note
       - squaremap-vanish
       - squaremap-worldguard
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
+ - squaremap-plotsquared - [GitHub](https://github.com/CreativeCraft/squaremap-plotsquared)
+   - squaremap integration for [PlotSquared](https://github.com/IntellectualSites/PlotSquared)
  - squaremarker (Paper & Fabric) - [GitHub](https://github.com/SentixDev/squaremarker)
    - Allows creating map markers through in-game commands
  - MapTowny - [GitHub](https://github.com/TownyAdvanced/MapTowny/releases)
