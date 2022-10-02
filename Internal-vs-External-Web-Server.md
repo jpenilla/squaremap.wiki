@@ -407,7 +407,7 @@ This section assumes that you have:
 ```sh
 $ sudo apt-get update
 $ sudo apt-get install certbot
-$ sudo cerbot --YOUR_WEBSERVER
+$ sudo certbot --YOUR_WEBSERVER
 ```
 
 Replace `YOUR_WEBSERVER` with either `apache` or `nginx` depending on which web server you set up.
