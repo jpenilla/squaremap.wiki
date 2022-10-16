@@ -79,18 +79,16 @@ The embed data is just open graph meta tags in the main html document. You can e
 Here is the default open graph meta tags to look for in `index.html`:
 
 ```html
-    <meta name="description" content="Blazing fast live mapping solution for Paper and friends">
-    <meta property="og:url" content="https://github.com/pl3xgaming/Pl3xMap">
+    <meta name="description" content="Blazing fast live mapping solution for Minecraft servers">
+    <meta property="og:url" content="https://github.com/jpenilla/squaremap">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Pl3xMap">
-    <meta property="og:description" content="Blazing fast live mapping solution for Paper and friends">
-    <meta property="og:image" content="https://github.com/pl3xgaming/Pl3xMap/raw/master/plugin/src/main/resources/web/images/og.png">
+    <meta property="og:title" content="squaremap">
+    <meta property="og:description" content="Blazing fast live mapping solution for Minecraft servers">
     <meta name="twitter:card" content="summary_large_image">
-    <meta property="twitter:domain" content="github.com/pl3xgaming/Pl3xMap">
-    <meta property="twitter:url" content="https://github.com/pl3xgaming/Pl3xMap">
-    <meta name="twitter:title" content="Pl3xMap">
-    <meta name="twitter:description" content="Blazing fast live mapping solution for Paper and friends">
-    <meta name="twitter:image" content="https://github.com/pl3xgaming/Pl3xMap/raw/master/plugin/src/main/resources/web/images/og.png">
+    <meta property="twitter:domain" content="github.com/jpenilla/squaremap">
+    <meta property="twitter:url" content="https://github.com/jpenilla/squaremap">
+    <meta name="twitter:title" content="squaremap">
+    <meta name="twitter:description" content="Blazing fast live mapping solution for Minecraft servers">
 ```
 
 ---
