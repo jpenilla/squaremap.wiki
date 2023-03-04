@@ -1,4 +1,4 @@
-When using squaremap on Forge, extra setup is required in order to have fluids colored properly on the web map.
+When using squaremap on Forge, extra setup is required in order to have modded fluids colored properly on the web map.
 
 ## Instructions
 
