@@ -3,7 +3,7 @@ When using squaremap on Forge, extra setup is required in order to have modded f
 ## Instructions
 
 1) Install squaremap on your **client**.
-2) Join your Forge server. Once you are loaded into the world, you can close the game (if you want), it's not needed anymore.
+2) Start your client and join your Forge server. Once you are loaded into the world, you can close the game (if you want), it's not needed anymore.
 
 A file named `fluids-export.yml` is now generated in your **client's** `squaremap` directory (located in the `.minecraft` directory, this is where the `mods` directory is).
 
