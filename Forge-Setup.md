@@ -3,9 +3,9 @@ When using squaremap on Forge, extra setup is required in order to have modded f
 ## Instructions
 
 1) Install squaremap on your **client**.
-2) Start your client and join your Forge server. Once you are loaded into the world, you can close the game (if you want), it's not needed anymore.
+2) Start your client and join your Forge server. Once you are loaded into the world, you can close the game, it's not needed anymore. You can also uninstall squaremap from your client, but don't delete the `squaremap` directory yet, as it's needed for the next step.
 
-A file named `fluids-export.yml` is now generated in your **client's** `squaremap` directory (located in the `.minecraft` directory, this is where the `mods` directory is).
+On joining the server, a file named `fluids-export.yml` is generated in your **client's** `squaremap` directory (located in the `.minecraft` directory, this is where the `mods` directory is).
 
 3) Copy all of the entries in the file into `advanced.yml` in your **server's** `advanced.yml` (located in your **server's** `squaremap` directory), under the `color-overrides.blocks` section. Be sure to indent properly! Save the file.
 4) Run `/map reload` or restart the server.
