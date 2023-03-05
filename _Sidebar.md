@@ -1,7 +1,7 @@
 * [[Home|Home]]
 * **Server Owners**
   * [[Installation|Installation]]
-    * [[Forge Setup|Forge Setup]]
+    * [[Modded Fluids Setup (Forge/Fabric)|Modded Fluids Setup (Forge/Fabric)]]
   * [[Commands and Permissions|Commands and Permissions]]
   * [[Default config.yml|Default config.yml]]
   * [[Default lang-en.yml|Default lang-en.yml]]
