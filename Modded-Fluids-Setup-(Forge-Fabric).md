@@ -1,9 +1,9 @@
-When using squaremap on Forge, extra setup is required in order to have modded fluids colored properly on the web map. This is because Forge only has API for Fluid colors and textures on the client side.
+Extra setup is required in order to have modded fluids colored properly on the web map. This is because fluid color information is only available client side.
 
 ## Instructions
 
 1) Install squaremap on your **client**.
-2) Start your client and join your Forge server. Once you are loaded into the world, you can close the game, it's not needed anymore. You can also uninstall squaremap from your client, but don't delete the `squaremap` directory yet, as it's needed for the next step.
+2) Start your client and join your modded server. Once you are loaded into the world, you can close the game, it's not needed anymore. You can also uninstall squaremap from your client, but don't delete the `squaremap` directory yet, as it's needed for the next step.
 
 On joining the server, a file named `fluids-export.yml` is generated in your **client's** `squaremap` directory (located in the `.minecraft` directory, this is where the `mods` directory is).
 
