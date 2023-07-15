@@ -252,10 +252,22 @@ world-settings:
           # the z-index of the world border on the map
           z-index: 1
 
-      # allows restricting the render-able area of the map. note that this will not affect already-rendered regions.
+      # allows restricting the renderable area of the map. note that this will not affect already-rendered regions.
+      # when more than one limit is configured, their areas will add together.
       visibility-limits:
       -   type: world-border
           enabled: 'false'
+      -   type: circle
+          enabled: 'false'
+          radius: 150
+          center-x: 0
+          center-z: 0
+      -   type: rectangle
+          enabled: 'false'
+          min-x: -100
+          max-x: 100
+          min-z: -200
+          max-z: 200
 
     # player tracker settings
     player-tracker:
