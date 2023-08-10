@@ -98,6 +98,9 @@ settings:
     # (sapling -> tree, mushroom -> huge mushroom)
     StructureGrowEvent: true
 
+    # Triggers when a player loads a chunk by moving into range of it
+    PlayerChunkLoadEvent: false
+
 # world specific settings
 world-settings:
 
@@ -163,6 +166,7 @@ world-settings:
         minecraft:white_tulip: '#D6E8E8'
         minecraft:wither_rose: '#211A16'
         minecraft:sunflower: '#FFEC4F'
+        minecraft:pink_petals: '#FFB4DB'
 
       # biome specific color overrides
       biomes:
@@ -179,5 +183,6 @@ world-settings:
           minecraft:jungle: '#1f8907'
           minecraft:dark_forest: '#1c7b07'
           minecraft:sparse_jungle: '#1f8907'
+          minecraft:mangrove_swamp: '#6f9623'
 
 ```
