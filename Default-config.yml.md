@@ -268,6 +268,19 @@ world-settings:
           max-x: 100
           min-z: -200
           max-z: 200
+      -   type: polygon
+          enabled: 'false'
+          points:
+          - 200,0
+          - 400,200
+          - 200,400
+          - 400,400
+          - 500,600
+          - 600,400
+          - 800,400
+          - 600,200
+          - 800,0
+          - 500,100
 
     # player tracker settings
     player-tracker:
