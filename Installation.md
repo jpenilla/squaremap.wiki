@@ -1,6 +1,6 @@
 Installation of the plugin is extremely simple.
 
-1) Download the plugin jar and place it in your server's `plugins` directory
+1) Download the plugin jar and place it in your server's `plugins` (Paper, Sponge) or `mods` directory (Forge, Fabric)
 2) Start your server to let all the default configs and files generate
 3) Edit the configuration to your liking
 4) Stop and start the server to use the edited configurations (a reload _might_ not be sufficient enough depending on the changes you've made, so just do a /stop and start it back up)
