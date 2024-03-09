@@ -2,6 +2,9 @@ Note: Addons listed below are assumed to be for Paper only unless otherwise note
 
 ## Plugins with direct integration
  - ChunkyBorder (Paper & Fabric) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
+   - Show your Chunky Border on the web map
+ - Heatmap - [GitHub](https://github.com/Arctic-Gaming-LLC/Heatmap) | [Spigot](https://www.spigotmc.org/resources/heatmap-player-movement-data-visualization-1-18-2.115407/)
+   - Player Movement Data Visualization
 
 ## Addon plugins
  - squaremap-addons - [GitHub](https://github.com/jpenilla/squaremap-addons)
