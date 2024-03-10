@@ -1,7 +1,7 @@
 Note: Addons listed below are assumed to be for Paper only unless otherwise noted.
 
 ## Plugins with direct integration
- - ChunkyBorder (Paper & Fabric) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
+ - ChunkyBorder (Paper, Fabric, and NeoForge) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
    - Show your Chunky Border on the web map
  - Heatmap - [GitHub](https://github.com/Arctic-Gaming-LLC/Heatmap) | [Spigot](https://www.spigotmc.org/resources/heatmap-player-movement-data-visualization-1-18-2.115407/)
    - Player Movement Data Visualization
@@ -22,7 +22,7 @@ Note: Addons listed below are assumed to be for Paper only unless otherwise note
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
  - squaremap-plotsquared - [GitHub](https://github.com/CreativeCraft/squaremap-plotsquared)
    - squaremap integration for [PlotSquared](https://github.com/IntellectualSites/PlotSquared)
- - squaremarker (Paper & Fabric) - [GitHub](https://github.com/SentixDev/squaremarker)
+ - squaremarker (Paper, Fabric, and NeoForge) - [GitHub](https://github.com/SentixDev/squaremarker)
    - Allows creating map markers through in-game commands
  - MapTowny - [GitHub](https://github.com/TownyAdvanced/MapTowny/releases)
    - Towny integration for squaremap
