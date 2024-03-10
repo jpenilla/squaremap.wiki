@@ -1,7 +1,7 @@
 Note: Addons listed below are assumed to be for Paper only unless otherwise noted.
 
 ## Plugins with direct integration
- - ChunkyBorder (Paper, Fabric, and NeoForge) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
+ - ChunkyBorder (Paper, Fabric, and NeoForge) - [GitHub](https://github.com/pop4959/ChunkyBorder) | [Modrinth](https://modrinth.com/plugin/chunkyborder) | [Spigot](https://www.spigotmc.org/resources/chunkyborder.84278/)
    - Show your Chunky Border on the web map
  - Heatmap - [GitHub](https://github.com/Arctic-Gaming-LLC/Heatmap) | [Spigot](https://www.spigotmc.org/resources/heatmap-player-movement-data-visualization-1-18-2.115407/)
    - Player Movement Data Visualization
