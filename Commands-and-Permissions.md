@@ -60,7 +60,9 @@ This will show the interactive help menu. Insert a full command and subcommand a
 /map hide [player]
 ```
 
-Permission: `squaremap.command.hide`
+Permission (use on self): `squaremap.command.hide`
+
+Permission (use on other players): `squaremap.command.hide.others`
 
 Hides a player from the map.
 
@@ -73,7 +75,9 @@ Players can omit the player param to hide themselves.
 /map show [player]
 ```
 
-Permission: `squaremap.command.show`
+Permission (use on self): `squaremap.command.show`
+
+Permission (use on other players): `squaremap.command.show.others`
 
 Shows a player on the map.
 
