@@ -165,3 +165,15 @@ Toggles whether renders log their progress.
 Permission: `squaremap.command.progresslogging`
 
 Configures the rate at which renders log progress, in seconds.
+
+---
+
+
+**link**:
+```
+/map link
+```
+
+Permission: `squaremap.command.link`
+
+Prints a link to the map as configured in `config.yml`. When used by a player it will give a link to follow that player on the map.
