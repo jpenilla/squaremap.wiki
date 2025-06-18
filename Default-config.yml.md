@@ -60,6 +60,12 @@ settings:
     # the port the internal web server will bind to
     port: 8080
 
+    # controls how often certain data is persisted to disk.
+    #  - when the internal web server is enabled, some data can be served from memory and only persisted to disk on shutdown.
+    #    setting to true will disable this behavior and flush json to disk immediately.
+    #  - when the internal web server is disabled, this option has no effect (json will be flushed to disk immediately)
+    flush-json-immediately: false
+
   # global UI settings
   ui:
 
