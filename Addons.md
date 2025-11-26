@@ -22,6 +22,8 @@ Note: Addons listed below are assumed to be for Paper only unless otherwise note
    - See the [README](https://github.com/jpenilla/squaremap-addons/blob/master/README.md) for more info
  - squaremap-plotsquared - [GitHub](https://github.com/CreativeCraft/squaremap-plotsquared)
    - squaremap integration for [PlotSquared](https://github.com/IntellectualSites/PlotSquared)
+ - squaremap-residence - [GitHub](https://github.com/M0diis/squaremap-residence)
+   - squaremap integration for [Residence](https://www.spigotmc.org/resources/residence-1-7-10-up-to-1-21.11480/)
  - squaremarker (Paper, Fabric, and NeoForge) - [GitHub](https://github.com/SentixDev/squaremarker)
    - Allows creating map markers through in-game commands
  - MapTowny - [GitHub](https://github.com/TownyAdvanced/MapTowny/releases)
