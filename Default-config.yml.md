@@ -205,15 +205,16 @@ world-settings:
       # zoom settings
       zoom:
 
-        # the maximum zoom level
-        # (it is advised to make this the default zoom level)
+        # highest generated zoom level and full-detail level
+        # increasing this adds a farther-out level at zoom 0
         maximum: 3
 
-        # the default zoom level
-        # (where original tiles will be drawn)
+        # zoom level used when opening the map
+        # set this equal to maximum to open at full detail
         default: 3
 
-        # extra zoom in levels beyond default
+        # additional zoom-in levels beyond maximum
+        # these enlarge existing tiles and do not add detail
         extra: 2
 
       # world markers
