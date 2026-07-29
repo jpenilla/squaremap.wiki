@@ -291,7 +291,9 @@ world-settings:
     # player tracker settings
     player-tracker:
 
-      # show players on the map
+      # show player positions and markers on the map
+      # when disabled, players still appear in the sidebar, but position and
+      # tracker data are omitted from players.json
       enabled: true
 
       # how often to update the players
@@ -300,7 +302,8 @@ world-settings:
       # show the layer control for player tracker
       show-controls: true
 
-      # hide the layer control (unchecked) by default
+      # hide the player marker layer (unchecked) by default
+      # this does not hide players from the sidebar
       default-hidden: false
 
       # the priority of the layer control in the control box
