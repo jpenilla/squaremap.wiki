@@ -10,6 +10,19 @@ The plugin only has 1 command, `/squaremap` with an alias of `/map`. This comman
 
 ---
 
+## World arguments
+
+World arguments follow the standard vanilla and modded dimension identifier syntax, as used by vanilla commands such as `/execute in`:
+
+* `minecraft:overworld`
+* `minecraft:the_nether`
+* `minecraft:the_end`
+* `modid:dimension_name`
+
+These are dimension identifiers, not the `level-name` from `server.properties` or legacy Bukkit-style world names. For dimensions in the `minecraft` namespace, the namespace may be omitted (for example, `overworld`). Tab completion will list the available identifiers.
+
+---
+
 **cancelrender**:
 ```
 /map cancelrender [world]
