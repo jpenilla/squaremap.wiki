@@ -11,11 +11,10 @@ command:
     message:
         console-must-specify-player: <red>You must specify a target player when running
             this command from console
-        player-not-found-for-input: <red>No player found for input '<input>'
         console-must-specify-world: <red>You must specify the world when running this
             command from console
-        no-such-world: <red>No such world '<world>'
-        map-not-enabled-for-world: <red>Map is not enabled for world '<world>'
+        no-such-world: No such world '<world>'
+        map-not-enabled-for-world: Map is not enabled for world '<world>'
         confirmation-required: <red>Confirmation required. Confirm using /<command>
             confirm.
         no-pending-commands: <red>You don't have any pending commands.
@@ -26,6 +25,45 @@ command:
                 seconds
             statusmessage: 'Render progress logging enabled: <enabled>, interval:
                 <green><seconds></green> seconds'
+        help:
+            help: squaremap command help
+            command: Command
+            description: Description
+            no_description: No description
+            arguments: Arguments
+            optional: Optional
+            showing_results_for_query: Showing search results for query
+            no_results_for_query: No results for query
+            available_commands: Available Commands
+            click_to_show_help: Click to show help for this command
+            page_out_of_range: 'Error: Page <page> is not in range. Must be in range
+                [1, <max_pages>]'
+            click_for_next_page: Click for next page
+            click_for_previous_page: Click for previous page
+        exception:
+            command-execution: <red>An internal error occurred while attempting to
+                perform this command.
+            no-permission: |-
+                <red>I'm sorry, but you do not have permission to perform this command.
+                Please contact the server administrators if you believe that this is in error.
+            invalid-argument: <red>Invalid command argument<white>:</white> <gray><message>
+            invalid-sender-type: <red>Invalid command sender type. You must be of
+                type <gray><required_sender_type></gray>.
+            invalid-syntax: <red>Invalid command syntax. Correct command syntax is<white>:</white>
+                <gray><correct_syntax>
+        parser-exception:
+            string: '''<input>'' is not a valid string of type <string_mode>'
+            number: '''<input>'' is not a valid number in the range <min> to <max>'
+            location:
+                invalid_format: '''<input>'' is not a valid location. Required format
+                    is ''<x> <z>'''
+                mixed_local_absolute: Cannot mix local and absolute coordinates. (either
+                    all coordinates use '^' or none do)
+            selector:
+                malformed: Selector '<input>' is malformed
+                too_many_players: More than 1 player selected in single player selector
+                non_player_in_player_selector: Non-player(s) selected in player selector
+        link: 'Click to open map: <green><click:open_url:''<link>''><link>'
     prefix: '<white>[<gradient:#C028FF:#5B00FF>squaremap</gradient>]</white> '
     description:
         help: Get help for squaremap commands
@@ -42,6 +80,7 @@ command:
             rate: Sets the interval in seconds for logging render progress
         hide: Hide a player from the map view
         show: Show a player on the map view
+        link: Get a link to the map at your current location
     argument:
         optional-world: Defaults to the players current world if not provided
         optional-center: Defaults to (<white>0<gray>,</gray> 0</white>) if unspecified
@@ -54,6 +93,7 @@ command:
     show:
         not-hidden: <red><player> is not hidden from map
         shown: <green><player> is no longer hidden from map
+click-to-copy: Click to copy to clipboard
 click-for-help: Click for help
 click-to-confirm: Click to confirm
 click-to-toggle: Click to toggle
@@ -71,8 +111,8 @@ ui:
 log:
     started-full-render: Started full map render for <world>
     started-radius-render: Started radius map render for <world>
-    scanning-region-files: Scanning region files... (this may take a moment)
-    found-total-region-files: Found <total> region files
+    scanning-region-files: Scanning region files for <world>... (this may take a moment)
+    found-total-region-files: Found <total> region files for <world>
     finished-rendering: Finished rendering map for <world>
     cancelled-rendering: Rendering map for <world> has been interrupted
     resumed-rendering: Rendering map for <world> has been resumed
@@ -86,9 +126,9 @@ log:
     internal-web-stopped: Internal webserver stopped
     internal-web-start-error: Internal webserver could not start
     could-not-create-directory: Could not create directory! <path>
-    could-not-read-region: Could not read map image for region <x>,<z> (image corrupted?).
-        It will be overwritten.
-    could-not-save-region: Could not save map for region <x>,<z>
+    could-not-read-image: Could not read map image '<path>' (image corrupted?). It
+        will be overwritten.
+    could-not-save-image: Could not save map image to '<path>'
     internal-web-not-running: An error occurred with the internal webserver
     update-checker:
         fetching-version-information: Fetching version information...
@@ -97,5 +137,4 @@ log:
         unknown-commit: Unknown commit '<commit>', cannot check for updates.
         behind-releases: squaremap is <behind> version(s) out of date.
         download-release: Download the latest release (<latest>) from <link>
-
 ```

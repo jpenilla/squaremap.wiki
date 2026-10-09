@@ -2,7 +2,7 @@ This is the main config file for the map.
 
 ```yaml
 # this is for internal use - do not change it!
-config-version: 1
+config-version: 3
 
 # global settings which apply across the entire plugin/server
 settings:
@@ -145,31 +145,6 @@ world-settings:
       # use -1 to use the world's max build height.
       max-height: -1
 
-      # This number of JVM threads to use for rendering
-      # (this is _not_ the same as cpu threads/cores)
-      # use -1 to use half the available threads
-      max-render-threads: -1
-
-      # The background-render where automatic updates are
-      # performed from triggered events
-      background-render:
-
-        # Enable this feature.
-        enabled: true
-
-        # The maximum amount of chunks to render from the queue at
-        # time. Setting this too high may cause lag on your main
-        # thread if the queue gets too large
-        max-chunks-per-interval: 1024
-
-        # How often to check the queue for any chunks needing updates
-        interval-seconds: 15
-
-        # This number of JVM threads to use for background rendering
-        # (this is _not_ the same as cpu threads/cores)
-        # use -1 to use half of the available threads
-        max-render-threads: -1
-
       # biome specific settings
       biomes:
 
@@ -217,11 +192,80 @@ world-settings:
         # these enlarge existing tiles and do not add detail
         extra: 2
 
+      # render settings for each render mode: full renders (/map fullrender),
+      # radius renders (/map radiusrender) and background renders
+      # (automatic updates from triggered events).
+      # settings set to "default" are calculated from the number of
+      # available CPU threads.
+      render:
+
+        full:
+
+          # the number of threads used to scan chunks.
+          # "default" uses about a quarter of the available CPU threads (at least 1)
+          workers: default
+
+          # the maximum number of chunk loads in progress at once for the world.
+          # "default" is 96 per worker
+          max-chunk-requests: default
+
+          # the maximum number of chunks being loaded or scanned at once.
+          # "default" is 64 per worker
+          max-active-chunks: default
+
+          # the maximum number of regions rendered at once
+          max-active-regions: 2
+
+          # the maximum number of chunks scanned together in one task
+          max-column-chunks: 16
+
+          # the number of loaded chunks kept for reuse by neighbouring chunks.
+          # "default" is the same as max-active-chunks
+          idle-chunk-cache-size: default
+
+        # the same settings as full renders
+        radius:
+          workers: default
+          max-chunk-requests: default
+          max-active-chunks: default
+          max-active-regions: 2
+          max-column-chunks: 16
+          idle-chunk-cache-size: default
+
+        # the same settings as full renders, plus background-only settings below.
+        # "default" workers is two thirds of the full render default (at least 1)
+        background:
+          workers: default
+          max-chunk-requests: default
+          max-active-chunks: default
+          max-active-regions: 2
+          max-column-chunks: 16
+          idle-chunk-cache-size: default
+
+          # enable background rendering
+          enabled: true
+
+          # how often to check the queue for any chunks needing updates
+          interval-seconds: 15
+
+          # the maximum amount of chunks to render from the queue per interval
+          max-chunks-per-interval: 2048
+
+      # region image saving settings
+      image-saving:
+
+        # the number of threads used to save region images
+        workers: 2
+
+        # the maximum number of region images waiting to be saved.
+        # renders wait for saves to catch up when this is reached
+        max-pending-images: 100
+
       # world markers
       markers:
 
         # how often to check for updates of the world markers
-        update-interval-seconds: 15
+        update-interval-seconds: 5
 
         # the spawn point of the world
         spawn-icon:
@@ -340,6 +384,10 @@ world-settings:
 
         # hide players in spectator gamemode
         spectators: true
+
+        # hide players wearing items that hide them from maps
+        # (items in the minecraft:map_invisibility_equipment tag, such as carved pumpkins)
+        map-invisibility-equipment: true
 
       # whether to use display names/colored nicknames instead of usernames on the map
       use-display-names: false

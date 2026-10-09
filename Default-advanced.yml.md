@@ -3,7 +3,7 @@ should never need to edit this file.
 
 ```yaml
 # this is for internal use - do not change it!
-config-version: 1
+config-version: 4
 
 # global settings which apply across the entire plugin/server
 settings:
@@ -130,7 +130,7 @@ world-settings:
     invisible-blocks:
     - minecraft:tall_grass
     - minecraft:fern
-    - minecraft:grass
+    - minecraft:short_grass
     - minecraft:large_fern
 
     # override mojang's colors
@@ -158,6 +158,7 @@ world-settings:
         minecraft:peony: '#EBC5FD'
         minecraft:rose_bush: '#9B221A'
         minecraft:spruce_leaves: '#619961'
+        minecraft:pale_oak_leaves: '#626760'
         minecraft:lilac: '#B66BB2'
         minecraft:cornflower: '#466AEB'
         minecraft:azure_bluet: '#F7F7F7'

@@ -146,6 +146,8 @@ Permission: `squaremap.command.resetmap`
 
 This reset the map for the specified world. This deletes _all_ map tiles for this world. This **cannot** be undone!
 
+This command can't be used while a full or radius render is running in that world. Cancel the render first with `/map cancelrender [world]`.
+
 ---
 
 **progresslogging**:
